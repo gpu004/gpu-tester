@@ -15,8 +15,8 @@
 <a data-k="gc" href="#cards"><kbd>gc</kbd>68 cards</a>
 <a data-k="gq" href="#questions"><kbd>gq</kbd>Questions</a>
 <a data-k="gn" href="#not-yet"><kbd>gn</kbd>Not yet</a>
-<a data-k="gh" href="https://github.com/gpu004/gpu-tester"><kbd>gh</kbd>GitHub</a>
-<a data-k="gm" href="https://dahiya.pages.dev"><kbd>gm</kbd>Tushar</a>
+<a data-k="gh" data-link="github" href="https://github.com/gpu004/gpu-tester"><kbd>gh</kbd>GitHub</a>
+<a data-k="gm" data-link="tushar" href="https://dahiya.pages.dev"><kbd>gm</kbd>Tushar</a>
 </nav>
 <main id="top">
 <div class="stage">
@@ -25,7 +25,7 @@
 <div class="out" id="out"></div>
 </div>
 <h1>Is this GPU any good?</h1>
-<p class="lead">A GPU can run cool, report no errors, and still <b>give you a wrong answer</b>. So this page gives yours some maths, and your CPU marks it. Nothing leaves your computer.</p>
+<p class="lead">A GPU can run cool, report no errors, and still <b>give you a wrong answer</b>. So this page gives yours some maths, and your CPU marks it. The test runs on your computer, and its results stay there.</p>
 
 <h2 id="cards">I rented 68 GPUs and read their histories</h2>
 <p>Each card keeps notes on itself: how long it has been on, which memory errors it has had, when it got too hot. Each square is one real card.</p>
@@ -39,8 +39,8 @@
 <div class="grid">
 <div><h3>Is it broken?</h3>NVIDIA's own diagnostics are the place to start. They also passed an H100 that was sending data back at 1.9 GB/s. Others managed 55.</div>
 <div><h3>What has it been through?</h3>The counters are on the card. Few tools tell you what they mean.</div>
-<div><h3>Is it as fast as it should be?</h3>One study of 3,534 cloud GPUs found the same model could <a href="https://downloads.silicondata.com/documents/GPGPU26_SiliconData.pdf">vary by up to 38%</a>.</div>
-<div><h3>Are its answers right?</h3>ByteDance had 23 GPUs that gave wrong answers. Standard stress tests <a href="https://www.usenix.org/conference/osdi26/presentation/zheng">missed over 60% of them</a>.</div>
+<div><h3>Is it as fast as it should be?</h3>One study of 3,534 cloud GPUs found the same model could <a data-link="silicon data paper" href="https://downloads.silicondata.com/documents/GPGPU26_SiliconData.pdf">vary by up to 38%</a>.</div>
+<div><h3>Are its answers right?</h3>ByteDance had 23 GPUs that gave wrong answers. Standard stress tests <a data-link="bytedance paper" href="https://www.usenix.org/conference/osdi26/presentation/zheng">missed over 60% of them</a>.</div>
 </div>
 
 <h2 id="not-yet">What this can't tell you yet</h2>
@@ -48,11 +48,12 @@
 <div><h3>A pass is not proof</h3>The test above takes seconds and touches 32 MB of memory. Some faults need hours to show up.</div>
 <div><h3>No truly broken card so far</h3>I've only caught faults I planted myself. A flipped bit is not the same as real damage.</div>
 <div><h3>One look per card</h3>The useful signal is change: errors rising, clocks falling. That needs a record that follows the card from one renter to the next.</div>
-<div><h3>It's an experiment</h3>The full test, for NVIDIA cards you rent, is <a href="https://github.com/gpu004/gpu-tester">on GitHub</a>. Made by <a href="https://dahiya.pages.dev">Tushar Dahiya</a>.</div>
+<div><h3>It's an experiment</h3>The full test, for NVIDIA cards you rent, is <a data-link="github" href="https://github.com/gpu004/gpu-tester">on GitHub</a>. Made by <a data-link="tushar" href="https://dahiya.pages.dev">Tushar Dahiya</a>.</div>
 </div>
 </main>
 </div>
 <script src="cards.js"></script>
 <script src="test.js"></script>
 <script src="page.js"></script>
+<script type="module" src="analytics.js"></script>
 </html>

@@ -8,7 +8,7 @@ A GPU can run cool, report no errors, and still give you a wrong answer. This pr
 
 ## The website
 
-The page gives your GPU some maths through WebGPU, and your CPU checks every answer. Click any square to flip one bit and see it get caught. The test runs in your browser and sends no results anywhere.
+The page gives your GPU some maths through WebGPU, and your CPU checks every answer. Click any square to flip one bit and see it get caught. The test runs in your browser and sends no results anywhere. The site counts visits and opened links anonymously, as described in [ANALYTICS.md](ANALYTICS.md).
 
 It also shows 68 cloud GPUs I measured: how long each had been on, its memory errors, and whether heat had slowed it down.
 
@@ -57,4 +57,4 @@ python gpucheck/gpucheck.py --plant sort
 
 The raw readings aren't included because they contain GPU serial numbers. `gpucheck/test_gpucheck.py` and `probes/site_cards.py` need them, so those two won't run from a fresh copy.
 
-The fonts are JetBrains Mono and Geist. Their licenses are in `site/FONT-LICENSES.txt`.
+The fonts are JetBrains Mono and Geist. Their licenses are in `site/FONT-LICENSES.txt`. `site/posthog-1.455.0.js` is a copy of [posthog-js](https://github.com/PostHog/posthog-js), with its license beside it.
