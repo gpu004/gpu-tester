@@ -1,0 +1,13 @@
+# Nothing is published unless it is listed here. results/ holds serial numbers of other people's GPUs.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/site/
+!/gpucheck/
+!/probes/
+/probes/*
+!/probes/gpuprobe.py
+!/probes/site_cards.py
+__pycache__/
+.DS_Store
